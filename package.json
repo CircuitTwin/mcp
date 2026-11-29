@@ -1,0 +1,44 @@
+{
+  "name": "@circuittwin/mcp",
+  "version": "0.1.0",
+  "mcpName": "ai.circuittwin/circuittwin",
+  "description": "Local stdio Model Context Protocol server for CircuitTwin (runs local ct engine or bridges to app.circuittwin.ai)",
+  "license": "MIT",
+  "homepage": "https://circuittwin.ai/docs/agents",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/CircuitTwin/mcp.git"
+  },
+  "bugs": {
+    "url": "https://circuittwin.ai/docs/agents"
+  },
+  "keywords": [
+    "circuittwin",
+    "mcp",
+    "model-context-protocol",
+    "embedded",
+    "firmware",
+    "simulation",
+    "digital-twin"
+  ],
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "bin": {
+    "circuittwin-mcp": "./bin/circuittwin-mcp.mjs"
+  },
+  "files": [
+    "bin/circuittwin-mcp.mjs",
+    "assets/icon.png",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build:mcpb": "node scripts/build-mcpb.mjs",
+    "test": "node --test test/mcp.test.mjs"
+  }
+}
